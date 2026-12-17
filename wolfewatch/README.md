@@ -1,0 +1,2 @@
+# WolfeWatch
+Open index.html in a browser. No installation required. Posts, votes and comments are stored in localStorage on this browser only. Flagging is local and does not notify moderators. No authentication, server, shared database, or media uploads are implemented. Before public deployment, implement verified student authentication, server-enforced vote uniqueness and expiry, moderation queues, rate limits, privacy rules, and database access policies. Do not publish identifying reports about students. This is an independent prototype.
